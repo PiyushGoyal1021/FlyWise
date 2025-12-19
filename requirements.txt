@@ -1,0 +1,8 @@
+# Core ML libraries
+numpy
+pandas
+scikit-learn
+joblib
+
+# Web app
+streamlit
